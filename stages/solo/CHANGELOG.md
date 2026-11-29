@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.40
+
+- The remote.it device 1.1.0.20261129002835 (connectd-go 5.6.1.20261129002835, connectd-source 52f445d82ebd): solo's
+  current release, which the add-on follows on its own.
+
 ## 0.13.39
 
 - The remote.it device 1.1.0.20261128210910 (connectd-go 5.6.1.20261128210910, connectd-source c8ecd950ef68): solo's
