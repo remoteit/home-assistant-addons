@@ -10,11 +10,6 @@ configuration:
   stage:
     name: Stage
     description: The remote.it environment this device registers with.
-  any_port:
-    name: Any port
-    description: >-
-      Let the portal open connections to any port on any host this machine reaches, not only the services you add.
-      Off by default.
   proxy_hosting:
     name: Allow proxy hosting
     description: >-
