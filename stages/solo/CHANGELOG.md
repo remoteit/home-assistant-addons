@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.42
+
+- The `any_port` option is gone: a port is reached through a service that lists it, on this machine or another on
+  your network. An installation that had the option saved keeps starting; Home Assistant drops the saved value.
+
 ## 0.13.41
 
 - The remote.it device 1.1.0.20261211012350 (connectd-go 5.6.1.20261211012350, connectd-source 0f9653411c78): solo's

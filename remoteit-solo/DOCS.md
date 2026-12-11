@@ -69,8 +69,6 @@ Any service on this device may point at another machine on your network: in the 
 machine's address as its host — your router at `192.168.1.1` port 80 or 443, a camera's RTSP port, a NAS's web UI. The
 device connects to it from the Home Assistant machine, so whatever that machine reaches, you reach.
 
-**Any port** lets you connect to a port without defining a service for it. Turn on the `any_port` option to allow it.
-
 ## Using an exit
 
 The device can send this machine's internet traffic out through a remote.it exit: choose an exit for it in the portal
@@ -115,7 +113,6 @@ host's network, −1 for `NET_ADMIN`; the tun device and the `homeassistant` rol
 | `registration_code` | a registration code, used once on the first start (or enter it in the panel) |
 | `device_name` | the name the device registers with, unless the code names it (`Home Assistant`) |
 | `stage` | remote.it's environment: `solo` |
-| `any_port` | let the portal open connections to any port on any host this machine reaches (off) |
 | `proxy_hosting` | allow this device to host a proxy when assigned in the portal (on) |
 | `exit_hosting` | allow this device to host an exit when assigned in the portal (on) |
 | `console` | let the portal open a terminal on the device, and an AI run commands there (on) |
