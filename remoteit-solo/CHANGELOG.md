@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.43
+
+- The remote.it device 1.1.0.20261211025315 (connectd-go 5.6.1.20261211025315, connectd-source 5937007f0193): solo's
+  current release, which the add-on follows on its own.
+
 ## 0.13.42
 
 - The `any_port` option is gone: a port is reached through a service that lists it, on this machine or another on
